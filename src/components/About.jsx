@@ -36,7 +36,7 @@ function About() {
               You already know my name, it&apos;s like right there
             </p>
             <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
-              Currently Inter at <b>Next Wealth</b> as Gen-AI Solution.
+              Currently Intern at <b>Next Wealth</b> as Gen-AI Solution.
             </p>
             <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
               I worked at <b>Foodingo</b> Pvt. Ltd as Full Stack Developer.
