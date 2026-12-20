@@ -1,4 +1,3 @@
-/* eslint-disable no-unused-vars */
 import { FaLinkedin, FaGithub, FaInstagram, FaFacebook } from "react-icons/fa";
 import ProfileImg from "../assets/img/shravan.jpg";
 
@@ -32,7 +31,7 @@ function About() {
               right there
             </p>
             <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
-              Currently Inter at <b>Next Wealth</b> as Gen-AI Solution.
+              Currently Intern at <b>Next Wealth</b> as Gen-AI Solution.
             </p>
             <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
               I worked at <b>Foodingo</b> Pvt. Ltd as Full Stack Developer.

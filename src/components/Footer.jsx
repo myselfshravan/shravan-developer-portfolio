@@ -60,7 +60,7 @@ function Footer() {
             </a>
           </li>
           <li>
-            <a href="#Contact" className="hover:underline">
+            <a href="#contact" className="hover:underline">
               Contact
             </a>
           </li>
